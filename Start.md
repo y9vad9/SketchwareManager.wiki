@@ -17,5 +17,5 @@ val list = manager.projects
 ```
 ### Java
 ```java
-List<SketchwareProject> = manager.getProjects();
+List<SketchwareProject> list = manager.getProjects();
 ```
