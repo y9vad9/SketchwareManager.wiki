@@ -28,7 +28,6 @@ dependencies {
 	implementation("com.github.justneon33:Sketchware-Project-Manager:beta-1.1")
 }
 ```
-
-More information on how it works read here: https://github.com/justneon33/Sketchware-Project-Manager/wiki
+**[Next](https://github.com/justneon33/Sketchware-Project-Manager/wiki/Start)**
 
 
