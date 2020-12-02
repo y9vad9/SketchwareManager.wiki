@@ -1,4 +1,4 @@
-# Project change
+# Project management
 You can delete, modify, etc. projects of your choice.<br>
 First, of all, let's get the project from our filesystem:
 ### Get list of projects
@@ -45,10 +45,10 @@ It will automatically check ids in ../mysc/list folder.<br><br>
 By the way you can copy project with new id:
 #### Kotlin
 ```kotlin
-project.copy(manager.nextFreeId, SketchwareDirs(myScFolder, myScProjectFile, bakFolder, dataFolder, SketchwareResourcesPaths(args..))
+project.copy(manager.nextFreeId, SketchwareConfig(myScFolder, myScProjectFile, bakFolder, dataFolder, SketchwareResourcesPaths(args..))
 ```
 #### Java
 ```java
-project.copy(manager.getNextFreeId(), SketchwareDirs(myScFolder, myScProjectFile, bakFolder, dataFolder, SketchwareResourcesPaths(args..)));
+project.copy(manager.getNextFreeId(), SketchwareConfig(myScFolder, myScProjectFile, bakFolder, dataFolder, SketchwareResourcesPaths(args..)));
 ```
 Where **myScProjectFile** is project info file (_../.sketchware/mysc/list/602/project_ for example).
