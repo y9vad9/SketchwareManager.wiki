@@ -25,9 +25,8 @@ repositories {
 After it add next:
 ```kotlin
 dependencies {
-	implementation("com.github.justneon33:Sketchware-Project-Manager:beta-1.1")
+	implementation("com.github.justneon33:Sketchware-Project-Manager:stable-1.2")
 }
 ```
-**[Next](https://github.com/justneon33/Sketchware-Project-Manager/wiki/Start)**
 
 
