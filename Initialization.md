@@ -24,4 +24,4 @@ val list = manager.projects
 ```java
 List<SketchwareProject> list = manager.getProjects();
 ```
-Check next tutorial - [How to get, create, delete, modify project](https://github.com/justneon33/Sketchware-Project-Manager/wiki/Project-change).
+Also check the next tutorial - [How to get, create, delete, modify project](https://github.com/justneon33/Sketchware-Project-Manager/wiki/Project-management).
