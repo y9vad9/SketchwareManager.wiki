@@ -32,7 +32,7 @@ fun main() {
 ```
 ### Java
 ```java
-public static void main(ArrayList<String> args) {
+public static void main() {
     // decrypt file by file path
     String text = "some text there..";
     byte[] bytes = ProjectFileDecryptor.INSTANCE.encrypt(text); // there encrypted byte array
