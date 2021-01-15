@@ -26,10 +26,14 @@ println(project.getProguardRules()) // prints proguard rules in project
 project.setProguardRules("..") // sets proguard rules
 // and another funcs..
 ```
+
 ### Managing project logic, view, etc.
-The library provides the ability to manage logic, layout, resources and other project information,
-but this isn't stable implementation, and the public API can change at any time.
+
+The library provides the ability to manage logic, layout, resources and other project information, but this isn't stable
+implementation, and the public API can change at any time.
+
 #### Example:
+
 ```kotlin
 val logicManager = project.logicManager
 val mainActivityEvents = logicManager.getEvents("MainActivity")
@@ -39,7 +43,9 @@ mainActivityEvents.forEach { event -> event.apply {
     }
 }
 ```
-More: [Data tutorials](https://github.com/y9neon/SketchwareManager/tree/master/tutorials/Receiving%20and%20managing%20project%20data%20(logic%2C%20view%2C%20resources%2C%20libraries)).
+
+More: [Data tutorials](https://github.com/y9neon/SketchwareManager/tree/master/tutorials/Receiving%20and%20managing%20project%20data%20(logic%2C%20view%2C%20resources%2C%20libraries))
+.
 
 ## Collections 📦
 
@@ -59,10 +65,10 @@ More: [Collections tutorial](https://github.com/y9neon/SketchwareManager/tree/ma
 
 ```groovy
 repositories {
-    maven { url 'https://jitpack.io' }
+    maven { url 'https://dl.bintray.com/kotlingang/maven' }
 }
 dependencies {
-    implementation 'com.github.y9neon:SketchwareManager:alpha-2.2.1'
+    implementation 'io.sketchware:Sketchware-Manager:alpha-2.2.5'
 }
 ```
 
@@ -70,9 +76,17 @@ dependencies {
 
 ```kotlin
 repositories {
-    maven("https://jitpack.io")
+    maven("https://dl.bintray.com/kotlingang/maven")
 }
 dependencies {
-    implementation("com.github.y9neon:SketchwareManager:alpha-2.2.1")
+    implementation("io.sketchware:Sketchware-Manager:alpha-2.2.5")
+}
+```
+
+#### Java implementation
+To use the library in Java, you need to add an additional dependency:
+```groovy
+dependencies {
+    implementation 'io.sketchware:java-wrapper:alpha-2.2.5'
 }
 ```
